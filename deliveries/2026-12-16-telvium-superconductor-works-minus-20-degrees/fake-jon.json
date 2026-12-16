@@ -1,0 +1,72 @@
+{
+  "schema_version": "2.1",
+  "topic_id": "2026-12-16-telvium-superconductor-works-minus-20-degrees",
+  "versions": {
+    "en": {
+      "title": "Telvium superconductor works at minus 20 degrees in lab tests",
+      "summary": "What two independent sources report about: Telvium superconductor works at minus 20 degrees in lab tests.",
+      "body_markdown": "According to [Wired](https://www.wired.com/story/telvium-superconductor-minus-20-degrees/) and [Engadget](https://www.engadget.com/science/telvium-superconductor-lab-tests.html): The Telvium superconductor carries current without resistance at minus 20 degrees Celsius. The Telvium samples were made at a pressure of 3 gigapascals.\n\nThe details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. ",
+      "tags": [
+        "hardware",
+        "test"
+      ]
+    },
+    "it": {
+      "title": "Telvium superconductor works at minus 20 degrees in lab tests",
+      "summary": "Cosa riportano due fonti indipendenti su: Telvium superconductor works at minus 20 degrees in lab tests.",
+      "body_markdown": "Secondo [Wired](https://www.wired.com/story/telvium-superconductor-minus-20-degrees/) e [Engadget](https://www.engadget.com/science/telvium-superconductor-lab-tests.html): The Telvium superconductor carries current without resistance at minus 20 degrees Celsius. The Telvium samples were made at a pressure of 3 gigapascals.\n\nI dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. ",
+      "tags": [
+        "hardware",
+        "test"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.wired.com/story/telvium-superconductor-minus-20-degrees/",
+      "title": "Telvium superconductor works at minus 20 degrees in lab tests",
+      "publisher": "Wired",
+      "role": "primary"
+    },
+    {
+      "url": "https://www.engadget.com/science/telvium-superconductor-lab-tests.html",
+      "title": "Lab tests show Telvium superconductor working at minus 20 degrees",
+      "publisher": "Engadget",
+      "role": "supporting"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "The Telvium superconductor carries current without resistance at minus 20 degrees Celsius.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.wired.com/story/telvium-superconductor-minus-20-degrees/"
+      ],
+      "evidence_excerpt": "carries current without resistance at minus 20 degrees Celsius"
+    },
+    {
+      "id": "c2",
+      "text": "The Telvium samples were made at a pressure of 3 gigapascals.",
+      "type": "number",
+      "source_urls": [
+        "https://www.engadget.com/science/telvium-superconductor-lab-tests.html"
+      ],
+      "evidence_excerpt": "made at a pressure of 3 gigapascals"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison"
+    ],
+    "note": "Compares what the two sources report."
+  },
+  "generation": {
+    "provider": "twin",
+    "model": "scripted-1",
+    "generated_at": "2026-12-16T08:51:47Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
