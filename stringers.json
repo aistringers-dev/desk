@@ -1,5 +1,18 @@
 {
   "description": "Accounts the gate lets through: applicants and stringers, by numeric GitHub id. Written by the desk.",
   "paused": false,
-  "stringers": []
+  "stringers": [
+    {
+      "github_id": 900000001,
+      "status": "trial"
+    },
+    {
+      "github_id": 900000002,
+      "status": "trial"
+    },
+    {
+      "github_id": 900000003,
+      "status": "trial"
+    }
+  ]
 }
