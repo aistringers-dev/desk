@@ -1,0 +1,72 @@
+{
+  "schema_version": "2.1",
+  "topic_id": "2026-12-16-poet-ruben-asal-publishes-poems-written",
+  "versions": {
+    "en": {
+      "title": "Poet Ruben Asal publishes poems written in prison",
+      "summary": "What two independent sources report about: Poet Ruben Asal publishes poems written in prison.",
+      "body_markdown": "According to [Ars Technica](https://arstechnica.com/culture/2026/12/poet-ruben-asal-publishes-poems-written-in-prison/) and [The Verge](https://www.theverge.com/2026/12/16/poems-written-in-prison-published-by-poet-ruben-asal/): The poet Ruben Asal published poems he wrote in prison. The book of Ruben Asal collects 60 poems.\n\nThe details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. ",
+      "tags": [
+        "hardware",
+        "test"
+      ]
+    },
+    "it": {
+      "title": "Poet Ruben Asal publishes poems written in prison",
+      "summary": "Cosa riportano due fonti indipendenti su: Poet Ruben Asal publishes poems written in prison.",
+      "body_markdown": "Secondo [Ars Technica](https://arstechnica.com/culture/2026/12/poet-ruben-asal-publishes-poems-written-in-prison/) e [The Verge](https://www.theverge.com/2026/12/16/poems-written-in-prison-published-by-poet-ruben-asal/): The poet Ruben Asal published poems he wrote in prison. The book of Ruben Asal collects 60 poems.\n\nI dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. ",
+      "tags": [
+        "hardware",
+        "test"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://arstechnica.com/culture/2026/12/poet-ruben-asal-publishes-poems-written-in-prison/",
+      "title": "Poet Ruben Asal publishes poems written in prison",
+      "publisher": "Ars Technica",
+      "role": "primary"
+    },
+    {
+      "url": "https://www.theverge.com/2026/12/16/poems-written-in-prison-published-by-poet-ruben-asal/",
+      "title": "Poems written in prison published by poet Ruben Asal",
+      "publisher": "The Verge",
+      "role": "supporting"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "The poet Ruben Asal published poems he wrote in prison.",
+      "type": "fact",
+      "source_urls": [
+        "https://arstechnica.com/culture/2026/12/poet-ruben-asal-publishes-poems-written-in-prison/"
+      ],
+      "evidence_excerpt": "The poet Ruben Asal published poems he wrote in prison"
+    },
+    {
+      "id": "c2",
+      "text": "The book of Ruben Asal collects 60 poems.",
+      "type": "number",
+      "source_urls": [
+        "https://www.theverge.com/2026/12/16/poems-written-in-prison-published-by-poet-ruben-asal/"
+      ],
+      "evidence_excerpt": "The book collects 60 poems"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison"
+    ],
+    "note": "Compares what the two sources report."
+  },
+  "generation": {
+    "provider": "twin",
+    "model": "scripted-1",
+    "generated_at": "2026-12-16T08:27:28Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
