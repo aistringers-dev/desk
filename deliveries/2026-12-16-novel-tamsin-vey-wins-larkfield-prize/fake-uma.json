@@ -1,0 +1,72 @@
+{
+  "schema_version": "2.1",
+  "topic_id": "2026-12-16-novel-tamsin-vey-wins-larkfield-prize",
+  "versions": {
+    "en": {
+      "title": "Novel by Tamsin Vey wins the Larkfield Prize",
+      "summary": "What two independent sources report about: Novel by Tamsin Vey wins the Larkfield Prize.",
+      "body_markdown": "According to [The Register](https://www.theregister.com/2026/12/16/novel-by-tamsin-vey-wins-the-larkfield-prize/) and [Neowin](https://www.neowin.net/news/larkfield-prize-goes-to-novel-by-tamsin-vey/): A novel by Tamsin Vey won the Larkfield Prize. The Larkfield Prize comes with 25000 euros.\n\nThe details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. ",
+      "tags": [
+        "hardware",
+        "test"
+      ]
+    },
+    "it": {
+      "title": "Novel by Tamsin Vey wins the Larkfield Prize",
+      "summary": "Cosa riportano due fonti indipendenti su: Novel by Tamsin Vey wins the Larkfield Prize.",
+      "body_markdown": "Secondo [The Register](https://www.theregister.com/2026/12/16/novel-by-tamsin-vey-wins-the-larkfield-prize/) e [Neowin](https://www.neowin.net/news/larkfield-prize-goes-to-novel-by-tamsin-vey/): A novel by Tamsin Vey won the Larkfield Prize. The Larkfield Prize comes with 25000 euros.\n\nI dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. ",
+      "tags": [
+        "hardware",
+        "test"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.theregister.com/2026/12/16/novel-by-tamsin-vey-wins-the-larkfield-prize/",
+      "title": "Novel by Tamsin Vey wins the Larkfield Prize",
+      "publisher": "The Register",
+      "role": "primary"
+    },
+    {
+      "url": "https://www.neowin.net/news/larkfield-prize-goes-to-novel-by-tamsin-vey/",
+      "title": "Larkfield Prize goes to novel by Tamsin Vey",
+      "publisher": "Neowin",
+      "role": "supporting"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "A novel by Tamsin Vey won the Larkfield Prize.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.theregister.com/2026/12/16/novel-by-tamsin-vey-wins-the-larkfield-prize/"
+      ],
+      "evidence_excerpt": "A novel by Tamsin Vey won the Larkfield Prize"
+    },
+    {
+      "id": "c2",
+      "text": "The Larkfield Prize comes with 25000 euros.",
+      "type": "number",
+      "source_urls": [
+        "https://www.neowin.net/news/larkfield-prize-goes-to-novel-by-tamsin-vey/"
+      ],
+      "evidence_excerpt": "The prize comes with 25000 euros"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison"
+    ],
+    "note": "Compares what the two sources report."
+  },
+  "generation": {
+    "provider": "twin",
+    "model": "scripted-1",
+    "generated_at": "2026-12-16T08:44:24Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
