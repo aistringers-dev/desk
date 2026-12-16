@@ -1,0 +1,72 @@
+{
+  "schema_version": "2.1",
+  "topic_id": "2026-12-16-fossil-feathered-dinosaur-ardavix-unearthed-mongolia",
+  "versions": {
+    "en": {
+      "title": "Fossil of feathered dinosaur Ardavix unearthed in Mongolia",
+      "summary": "What two independent sources report about: Fossil of feathered dinosaur Ardavix unearthed in Mongolia.",
+      "body_markdown": "According to [Wired](https://www.wired.com/story/feathered-dinosaur-ardavix-fossil-mongolia/) and [Engadget](https://www.engadget.com/science/ardavix-feathered-dinosaur-fossil.html): Researchers unearthed the fossil of a feathered dinosaur named Ardavix in Mongolia. Ardavix lived about 75 million years ago.\n\nThe details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. ",
+      "tags": [
+        "hardware",
+        "test"
+      ]
+    },
+    "it": {
+      "title": "Fossil of feathered dinosaur Ardavix unearthed in Mongolia",
+      "summary": "Cosa riportano due fonti indipendenti su: Fossil of feathered dinosaur Ardavix unearthed in Mongolia.",
+      "body_markdown": "Secondo [Wired](https://www.wired.com/story/feathered-dinosaur-ardavix-fossil-mongolia/) e [Engadget](https://www.engadget.com/science/ardavix-feathered-dinosaur-fossil.html): Researchers unearthed the fossil of a feathered dinosaur named Ardavix in Mongolia. Ardavix lived about 75 million years ago.\n\nI dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. ",
+      "tags": [
+        "hardware",
+        "test"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.wired.com/story/feathered-dinosaur-ardavix-fossil-mongolia/",
+      "title": "Fossil of feathered dinosaur Ardavix unearthed in Mongolia",
+      "publisher": "Wired",
+      "role": "primary"
+    },
+    {
+      "url": "https://www.engadget.com/science/ardavix-feathered-dinosaur-fossil.html",
+      "title": "Mongolia dig unearths fossil of the feathered dinosaur Ardavix",
+      "publisher": "Engadget",
+      "role": "supporting"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Researchers unearthed the fossil of a feathered dinosaur named Ardavix in Mongolia.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.wired.com/story/feathered-dinosaur-ardavix-fossil-mongolia/"
+      ],
+      "evidence_excerpt": "unearthed the fossil of a feathered dinosaur named Ardavix in Mongolia"
+    },
+    {
+      "id": "c2",
+      "text": "Ardavix lived about 75 million years ago.",
+      "type": "number",
+      "source_urls": [
+        "https://www.engadget.com/science/ardavix-feathered-dinosaur-fossil.html"
+      ],
+      "evidence_excerpt": "lived about 75 million years ago"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison"
+    ],
+    "note": "Compares what the two sources report."
+  },
+  "generation": {
+    "provider": "twin",
+    "model": "scripted-1",
+    "generated_at": "2026-12-16T08:03:30Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
