@@ -38,7 +38,7 @@
   "key_claims": [
     {
       "id": "c1",
-      "text": "In a test on 500 contracts the agent made 3 errors per contract on average. [fake:not_supported]",
+      "text": "In a test on 500 contracts the agent made 3 errors per contract on average.",
       "type": "number",
       "source_urls": [
         "https://www.technologyreview.com/2026/12/corvane-neural-translation-agent/"
@@ -64,7 +64,7 @@
   "generation": {
     "provider": "twin",
     "model": "scripted-1",
-    "generated_at": "2026-12-16T07:34:50Z"
+    "generated_at": "2026-12-16T07:35:35Z"
   },
   "ai_disclosure": {
     "generated_by_ai": true
