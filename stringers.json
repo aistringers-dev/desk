@@ -20,10 +20,14 @@
     },
     {
       "github_id": 900000005,
-      "status": "trial"
+      "status": "active"
     },
     {
       "github_id": 900000006,
+      "status": "trial"
+    },
+    {
+      "github_id": 900000007,
       "status": "trial"
     },
     {
