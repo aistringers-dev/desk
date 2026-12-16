@@ -37,6 +37,10 @@
     {
       "github_id": 900000009,
       "status": "trial"
+    },
+    {
+      "github_id": 900000010,
+      "status": "trial"
     }
   ]
 }
