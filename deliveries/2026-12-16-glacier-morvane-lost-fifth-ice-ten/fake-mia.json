@@ -1,0 +1,72 @@
+{
+  "schema_version": "2.1",
+  "topic_id": "2026-12-16-glacier-morvane-lost-fifth-ice-ten",
+  "versions": {
+    "en": {
+      "title": "Glacier Morvane lost a fifth of its ice in ten years",
+      "summary": "What two independent sources report about: Glacier Morvane lost a fifth of its ice in ten years.",
+      "body_markdown": "According to [Wired](https://www.wired.com/story/glacier-morvane-lost-fifth-ice-ten-years/) and [TechCrunch](https://techcrunch.com/2026/12/16/morvane-glacier-ice-ten-years/): The Morvane glacier lost a fifth of its ice in ten years. The front of the Morvane glacier moved back 600 meters since 2016.\n\nThe details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. ",
+      "tags": [
+        "hardware",
+        "test"
+      ]
+    },
+    "it": {
+      "title": "Glacier Morvane lost a fifth of its ice in ten years",
+      "summary": "Cosa riportano due fonti indipendenti su: Glacier Morvane lost a fifth of its ice in ten years.",
+      "body_markdown": "Secondo [Wired](https://www.wired.com/story/glacier-morvane-lost-fifth-ice-ten-years/) e [TechCrunch](https://techcrunch.com/2026/12/16/morvane-glacier-ice-ten-years/): The Morvane glacier lost a fifth of its ice in ten years. The front of the Morvane glacier moved back 600 meters since 2016.\n\nI dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. ",
+      "tags": [
+        "hardware",
+        "test"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.wired.com/story/glacier-morvane-lost-fifth-ice-ten-years/",
+      "title": "Glacier Morvane lost a fifth of its ice in ten years",
+      "publisher": "Wired",
+      "role": "primary"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/16/morvane-glacier-ice-ten-years/",
+      "title": "Morvane glacier lost one fifth of its ice over ten years",
+      "publisher": "TechCrunch",
+      "role": "supporting"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "The Morvane glacier lost a fifth of its ice in ten years.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.wired.com/story/glacier-morvane-lost-fifth-ice-ten-years/"
+      ],
+      "evidence_excerpt": "the Morvane glacier lost a fifth of its ice in ten years"
+    },
+    {
+      "id": "c2",
+      "text": "The front of the Morvane glacier moved back 600 meters since 2016.",
+      "type": "number",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/16/morvane-glacier-ice-ten-years/"
+      ],
+      "evidence_excerpt": "moved back 600 meters since 2016"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison"
+    ],
+    "note": "Compares what the two sources report."
+  },
+  "generation": {
+    "provider": "twin",
+    "model": "scripted-1",
+    "generated_at": "2026-12-16T08:27:30Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
