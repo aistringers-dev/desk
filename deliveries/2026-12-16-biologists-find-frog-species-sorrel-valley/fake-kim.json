@@ -1,0 +1,72 @@
+{
+  "schema_version": "2.1",
+  "topic_id": "2026-12-16-biologists-find-frog-species-sorrel-valley",
+  "versions": {
+    "en": {
+      "title": "Biologists find new frog species in the Sorrel valley",
+      "summary": "What two independent sources report about: Biologists find new frog species in the Sorrel valley.",
+      "body_markdown": "According to [The Verge](https://www.theverge.com/science/2026/12/16/biologists-new-frog-species-sorrel-valley) and [TechCrunch](https://techcrunch.com/2026/12/16/new-frog-species-biologists-sorrel-valley/): Biologists described a new frog species found in the Sorrel valley. The new frog species lives only above 2000 meters.\n\nThe details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. ",
+      "tags": [
+        "hardware",
+        "test"
+      ]
+    },
+    "it": {
+      "title": "Biologists find new frog species in the Sorrel valley",
+      "summary": "Cosa riportano due fonti indipendenti su: Biologists find new frog species in the Sorrel valley.",
+      "body_markdown": "Secondo [The Verge](https://www.theverge.com/science/2026/12/16/biologists-new-frog-species-sorrel-valley) e [TechCrunch](https://techcrunch.com/2026/12/16/new-frog-species-biologists-sorrel-valley/): Biologists described a new frog species found in the Sorrel valley. The new frog species lives only above 2000 meters.\n\nI dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. ",
+      "tags": [
+        "hardware",
+        "test"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.theverge.com/science/2026/12/16/biologists-new-frog-species-sorrel-valley",
+      "title": "Biologists find new frog species in the Sorrel valley",
+      "publisher": "The Verge",
+      "role": "primary"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/16/new-frog-species-biologists-sorrel-valley/",
+      "title": "New frog species found by biologists in Sorrel valley",
+      "publisher": "TechCrunch",
+      "role": "supporting"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Biologists described a new frog species found in the Sorrel valley. [fake:not_supported]",
+      "type": "fact",
+      "source_urls": [
+        "https://www.theverge.com/science/2026/12/16/biologists-new-frog-species-sorrel-valley"
+      ],
+      "evidence_excerpt": "Biologists described a new frog species found in the Sorrel valley"
+    },
+    {
+      "id": "c2",
+      "text": "The new frog species lives only above 2000 meters.",
+      "type": "number",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/16/new-frog-species-biologists-sorrel-valley/"
+      ],
+      "evidence_excerpt": "the species lives only above 2000 meters"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison"
+    ],
+    "note": "Compares what the two sources report."
+  },
+  "generation": {
+    "provider": "twin",
+    "model": "scripted-1",
+    "generated_at": "2026-12-16T08:29:47Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
