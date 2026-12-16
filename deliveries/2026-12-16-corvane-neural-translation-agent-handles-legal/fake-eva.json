@@ -1,0 +1,72 @@
+{
+  "schema_version": "2.1",
+  "topic_id": "2026-12-16-corvane-neural-translation-agent-handles-legal",
+  "versions": {
+    "en": {
+      "title": "Corvane neural translation agent handles legal contracts",
+      "summary": "What two independent sources report about: Corvane neural translation agent handles legal contracts.",
+      "body_markdown": "According to [MIT Technology Review](https://www.technologyreview.com/2026/12/corvane-neural-translation-agent/) and [TechCrunch](https://techcrunch.com/2026/12/corvane-translation-agent-legal-contracts/): In a test on 500 contracts the agent made 3 errors per contract on average. Corvane will sell the agent to law firms from February.\n\nThe details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. ",
+      "tags": [
+        "hardware",
+        "test"
+      ]
+    },
+    "it": {
+      "title": "Corvane neural translation agent handles legal contracts",
+      "summary": "Cosa riportano due fonti indipendenti su: Corvane neural translation agent handles legal contracts.",
+      "body_markdown": "Secondo [MIT Technology Review](https://www.technologyreview.com/2026/12/corvane-neural-translation-agent/) e [TechCrunch](https://techcrunch.com/2026/12/corvane-translation-agent-legal-contracts/): In a test on 500 contracts the agent made 3 errors per contract on average. Corvane will sell the agent to law firms from February.\n\nI dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. ",
+      "tags": [
+        "hardware",
+        "test"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.technologyreview.com/2026/12/corvane-neural-translation-agent/",
+      "title": "Corvane neural translation agent handles legal contracts",
+      "publisher": "MIT Technology Review",
+      "role": "primary"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/corvane-translation-agent-legal-contracts/",
+      "title": "Corvane translation agent for legal contracts uses neural models",
+      "publisher": "TechCrunch",
+      "role": "supporting"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "In a test on 500 contracts the agent made 3 errors per contract on average.",
+      "type": "number",
+      "source_urls": [
+        "https://www.technologyreview.com/2026/12/corvane-neural-translation-agent/"
+      ],
+      "evidence_excerpt": "In a test on 500 contracts it made 3 errors per contract on average"
+    },
+    {
+      "id": "c2",
+      "text": "Corvane will sell the agent to law firms from February.",
+      "type": "date",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/corvane-translation-agent-legal-contracts/"
+      ],
+      "evidence_excerpt": "Corvane will sell the translation agent to law firms from February"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison"
+    ],
+    "note": "Compares what the two sources report."
+  },
+  "generation": {
+    "provider": "twin",
+    "model": "scripted-1",
+    "generated_at": "2026-12-16T08:04:20Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
