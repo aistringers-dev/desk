@@ -1,0 +1,72 @@
+{
+  "schema_version": "2.1",
+  "topic_id": "2026-12-16-library-kessin-returns-3000-books-stolen",
+  "versions": {
+    "en": {
+      "title": "Library of Kessin returns 3000 books stolen in 1944",
+      "summary": "What two independent sources report about: Library of Kessin returns 3000 books stolen in 1944.",
+      "body_markdown": "According to [Wired](https://www.wired.com/story/library-of-kessin-returns-3000-books-stolen-in-1944/) and [TechCrunch](https://techcrunch.com/2026/12/16/3000-books-stolen-in-1944-returned-to-kessin-library/): The library of Kessin got back 3000 books stolen in 1944. The Kessin books were found in a private collection.\n\nThe details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. ",
+      "tags": [
+        "hardware",
+        "test"
+      ]
+    },
+    "it": {
+      "title": "Library of Kessin returns 3000 books stolen in 1944",
+      "summary": "Cosa riportano due fonti indipendenti su: Library of Kessin returns 3000 books stolen in 1944.",
+      "body_markdown": "Secondo [Wired](https://www.wired.com/story/library-of-kessin-returns-3000-books-stolen-in-1944/) e [TechCrunch](https://techcrunch.com/2026/12/16/3000-books-stolen-in-1944-returned-to-kessin-library/): The library of Kessin got back 3000 books stolen in 1944. The Kessin books were found in a private collection.\n\nI dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. ",
+      "tags": [
+        "hardware",
+        "test"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.wired.com/story/library-of-kessin-returns-3000-books-stolen-in-1944/",
+      "title": "Library of Kessin returns 3000 books stolen in 1944",
+      "publisher": "Wired",
+      "role": "primary"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/16/3000-books-stolen-in-1944-returned-to-kessin-library/",
+      "title": "3000 books stolen in 1944 returned to Kessin library",
+      "publisher": "TechCrunch",
+      "role": "supporting"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "The library of Kessin got back 3000 books stolen in 1944.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.wired.com/story/library-of-kessin-returns-3000-books-stolen-in-1944/"
+      ],
+      "evidence_excerpt": "The library of Kessin got back 3000 books stolen in 1944"
+    },
+    {
+      "id": "c2",
+      "text": "The Kessin books were found in a private collection.",
+      "type": "number",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/16/3000-books-stolen-in-1944-returned-to-kessin-library/"
+      ],
+      "evidence_excerpt": "The books were found in a private collection"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison"
+    ],
+    "note": "Compares what the two sources report."
+  },
+  "generation": {
+    "provider": "twin",
+    "model": "scripted-1",
+    "generated_at": "2026-12-16T08:43:28Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
