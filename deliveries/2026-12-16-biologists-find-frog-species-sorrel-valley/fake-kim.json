@@ -38,7 +38,7 @@
   "key_claims": [
     {
       "id": "c1",
-      "text": "Biologists described a new frog species found in the Sorrel valley. [fake:not_supported]",
+      "text": "Biologists described a new frog species found in the Sorrel valley.",
       "type": "fact",
       "source_urls": [
         "https://www.theverge.com/science/2026/12/16/biologists-new-frog-species-sorrel-valley"
@@ -47,7 +47,7 @@
     },
     {
       "id": "c2",
-      "text": "The new frog species lives only above 2000 meters.",
+      "text": "The new frog species lives only above 2000 meters. [fake:not_supported]",
       "type": "number",
       "source_urls": [
         "https://techcrunch.com/2026/12/16/new-frog-species-biologists-sorrel-valley/"
@@ -64,7 +64,7 @@
   "generation": {
     "provider": "twin",
     "model": "scripted-1",
-    "generated_at": "2026-12-16T08:46:08Z"
+    "generated_at": "2026-12-16T08:47:05Z"
   },
   "ai_disclosure": {
     "generated_by_ai": true
