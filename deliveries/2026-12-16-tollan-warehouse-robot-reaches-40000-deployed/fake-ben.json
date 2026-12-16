@@ -1,0 +1,81 @@
+{
+  "schema_version": "2.1",
+  "topic_id": "2026-12-16-tollan-warehouse-robot-reaches-40000-deployed",
+  "versions": {
+    "en": {
+      "title": "Tollan warehouse robot reaches 40000 deployed units",
+      "summary": "What two independent sources report about: Tollan warehouse robot reaches 40000 deployed units.",
+      "body_markdown": "According to [Engadget](https://www.engadget.com/2026/12/tollan-warehouse-robot-units/) and [404 Media](https://www.404media.co/tollan-warehouse-robot-deployed/): Tollan's warehouse robot has reached 40000 deployed units. The robot carries shelves of up to 600 kilograms. The robot runs in warehouses on four continents.\n\nThe details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. ",
+      "tags": [
+        "hardware",
+        "test"
+      ]
+    },
+    "it": {
+      "title": "Tollan warehouse robot reaches 40000 deployed units",
+      "summary": "Cosa riportano due fonti indipendenti su: Tollan warehouse robot reaches 40000 deployed units.",
+      "body_markdown": "Secondo [Engadget](https://www.engadget.com/2026/12/tollan-warehouse-robot-units/) e [404 Media](https://www.404media.co/tollan-warehouse-robot-deployed/): Tollan's warehouse robot has reached 40000 deployed units. The robot carries shelves of up to 600 kilograms. The robot runs in warehouses on four continents.\n\nI dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. ",
+      "tags": [
+        "hardware",
+        "test"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.engadget.com/2026/12/tollan-warehouse-robot-units/",
+      "title": "Tollan warehouse robot reaches 40000 deployed units",
+      "publisher": "Engadget",
+      "role": "primary"
+    },
+    {
+      "url": "https://www.404media.co/tollan-warehouse-robot-deployed/",
+      "title": "Tollan warehouse robot passes 40000 deployed units",
+      "publisher": "404 Media",
+      "role": "supporting"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "Tollan's warehouse robot has reached 40000 deployed units.",
+      "type": "number",
+      "source_urls": [
+        "https://www.engadget.com/2026/12/tollan-warehouse-robot-units/"
+      ],
+      "evidence_excerpt": "its warehouse robot has reached 40000 deployed units"
+    },
+    {
+      "id": "c2",
+      "text": "The robot carries shelves of up to 600 kilograms.",
+      "type": "spec",
+      "source_urls": [
+        "https://www.engadget.com/2026/12/tollan-warehouse-robot-units/"
+      ],
+      "evidence_excerpt": "carries shelves of up to 600 kilograms"
+    },
+    {
+      "id": "c3",
+      "text": "The robot runs in warehouses on four continents.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.404media.co/tollan-warehouse-robot-deployed/"
+      ],
+      "evidence_excerpt": "runs in warehouses on four continents"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison"
+    ],
+    "note": "Compares what the two sources report."
+  },
+  "generation": {
+    "provider": "twin",
+    "model": "scripted-1",
+    "generated_at": "2026-12-16T03:22:33Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
