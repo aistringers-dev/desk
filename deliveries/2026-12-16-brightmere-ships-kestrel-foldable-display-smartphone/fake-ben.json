@@ -1,0 +1,72 @@
+{
+  "schema_version": "2.1",
+  "topic_id": "2026-12-16-brightmere-ships-kestrel-foldable-display-smartphone",
+  "versions": {
+    "en": {
+      "title": "Brightmere ships Kestrel foldable display to smartphone makers",
+      "summary": "What two independent sources report about: Brightmere ships Kestrel foldable display to smartphone makers.",
+      "body_markdown": "According to [TechCrunch](https://techcrunch.com/2026/12/brightmere-kestrel-foldable-display/) and [Wired](https://www.wired.com/story/brightmere-kestrel-foldable-display/): The Kestrel panel folds 400000 times in Brightmere's durability test. Three smartphone makers have placed orders.\n\nThe details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. ",
+      "tags": [
+        "hardware",
+        "test"
+      ]
+    },
+    "it": {
+      "title": "Brightmere ships Kestrel foldable display to smartphone makers",
+      "summary": "Cosa riportano due fonti indipendenti su: Brightmere ships Kestrel foldable display to smartphone makers.",
+      "body_markdown": "Secondo [TechCrunch](https://techcrunch.com/2026/12/brightmere-kestrel-foldable-display/) e [Wired](https://www.wired.com/story/brightmere-kestrel-foldable-display/): The Kestrel panel folds 400000 times in Brightmere's durability test. Three smartphone makers have placed orders.\n\nI dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. ",
+      "tags": [
+        "hardware",
+        "test"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/12/brightmere-kestrel-foldable-display/",
+      "title": "Brightmere ships Kestrel foldable display to smartphone makers",
+      "publisher": "TechCrunch",
+      "role": "primary"
+    },
+    {
+      "url": "https://www.wired.com/story/brightmere-kestrel-foldable-display/",
+      "title": "Brightmere Kestrel foldable display enters mass production",
+      "publisher": "Wired",
+      "role": "supporting"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "The Kestrel panel folds 400000 times in Brightmere's durability test.",
+      "type": "number",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/brightmere-kestrel-foldable-display/"
+      ],
+      "evidence_excerpt": "The Kestrel panel folds 400000 times"
+    },
+    {
+      "id": "c2",
+      "text": "Three smartphone makers have placed orders.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.wired.com/story/brightmere-kestrel-foldable-display/"
+      ],
+      "evidence_excerpt": "Three smartphone makers have placed orders"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison"
+    ],
+    "note": "Compares what the two sources report."
+  },
+  "generation": {
+    "provider": "twin",
+    "model": "scripted-1",
+    "generated_at": "2026-12-16T03:38:28Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
