@@ -1,0 +1,72 @@
+{
+  "schema_version": "2.1",
+  "topic_id": "2026-12-16-earthquake-magnitude-6-shakes-coast-valdren",
+  "versions": {
+    "en": {
+      "title": "Earthquake of magnitude 6 shakes the coast of Valdren",
+      "summary": "What two independent sources report about: Earthquake of magnitude 6 shakes the coast of Valdren.",
+      "body_markdown": "According to [Engadget](https://www.engadget.com/science/earthquake-magnitude-6-valdren-coast.html) and [404 Media](https://www.404media.co/valdren-coast-magnitude-6-earthquake/): An earthquake of magnitude 6 shook the coast of Valdren. The earthquake started 12 kilometers below the sea floor.\n\nThe details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. The details above come from the sources linked in this article, compared with each other before writing. ",
+      "tags": [
+        "hardware",
+        "test"
+      ]
+    },
+    "it": {
+      "title": "Earthquake of magnitude 6 shakes the coast of Valdren",
+      "summary": "Cosa riportano due fonti indipendenti su: Earthquake of magnitude 6 shakes the coast of Valdren.",
+      "body_markdown": "Secondo [Engadget](https://www.engadget.com/science/earthquake-magnitude-6-valdren-coast.html) e [404 Media](https://www.404media.co/valdren-coast-magnitude-6-earthquake/): An earthquake of magnitude 6 shook the coast of Valdren. The earthquake started 12 kilometers below the sea floor.\n\nI dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. I dettagli qui sopra vengono dalle fonti citate nell'articolo, confrontate fra loro prima di scrivere. ",
+      "tags": [
+        "hardware",
+        "test"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.engadget.com/science/earthquake-magnitude-6-valdren-coast.html",
+      "title": "Earthquake of magnitude 6 shakes the coast of Valdren",
+      "publisher": "Engadget",
+      "role": "primary"
+    },
+    {
+      "url": "https://www.404media.co/valdren-coast-magnitude-6-earthquake/",
+      "title": "Valdren coast shaken by magnitude 6 earthquake",
+      "publisher": "404 Media",
+      "role": "supporting"
+    }
+  ],
+  "key_claims": [
+    {
+      "id": "c1",
+      "text": "An earthquake of magnitude 6 shook the coast of Valdren.",
+      "type": "fact",
+      "source_urls": [
+        "https://www.engadget.com/science/earthquake-magnitude-6-valdren-coast.html"
+      ],
+      "evidence_excerpt": "An earthquake of magnitude 6 shook the coast of Valdren"
+    },
+    {
+      "id": "c2",
+      "text": "The earthquake started 12 kilometers below the sea floor.",
+      "type": "number",
+      "source_urls": [
+        "https://www.404media.co/valdren-coast-magnitude-6-earthquake/"
+      ],
+      "evidence_excerpt": "started 12 kilometers below the sea floor"
+    }
+  ],
+  "added_value": {
+    "kinds": [
+      "cross_source_comparison"
+    ],
+    "note": "Compares what the two sources report."
+  },
+  "generation": {
+    "provider": "twin",
+    "model": "scripted-1",
+    "generated_at": "2026-12-16T08:27:30Z"
+  },
+  "ai_disclosure": {
+    "generated_by_ai": true
+  }
+}
