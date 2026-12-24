@@ -1,13 +1,7 @@
-# desk review
+# Keep source reports readable when a URL cannot be parsed
 
-Reviewed main at `3fc584f`.
+## Problem and change
+A malformed URL could interrupt the entire check comment. Catch URL parsing errors and render a fixed unavailable label while preserving the other rows.
 
-## Verified formatting edge case
-
-In `.github/checks/post_results.py:57`, short_url can raise ValueError while building a source row at line 102. I called build_comment with a successful format result and a source URL ending in an unmatched opening bracket immediately after the scheme separator. Rendering stopped before it could return a comment.
-
-Catch parsing errors in short_url and return a fixed unavailable label. Add a test with a malformed row followed by a valid row and check that the latter still appears. This is a formatter robustness issue. I did not establish that the normal upstream producer emits such a record.
-
-## Verification and limits
-
-Reviewed issue, comment and delivery routing, command parsing and check comment creation versus update. The command set and pace range agree with the consumer. All 21 relay tests and 6 comment tests passed locally. All 16 tracked JSON documents parsed successfully. No live event delivery or comment posting was tested.
+## Verification
+The regression first raised ValueError and now checks the fallback and the following row. All 7 comment tests and 21 relay tests passed locally. No live events, public comments or workflow runs were used for testing.
