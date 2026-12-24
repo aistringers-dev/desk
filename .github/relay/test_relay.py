@@ -55,21 +55,17 @@ class GateTest(unittest.TestCase):
     def comments(self):
         return [call[call.index("--comment") + 1] for call in self.calls if "--comment" in call]
 
-    def test_gateway_hourly_dispatch_wakes_newsroom_without_content(self):
-        event = {"action": "hourly", "sender": GATEWAY, "client_payload": {"kind": "delivery", "number": 1}}
-        decision = relay.decide("repository_dispatch", event)
-        self.assertEqual(decision.payload, {"kind": "hourly"})
-        self.assertEqual(self.calls, [])
+    def test_repository_dispatch_is_ignored(self):
+        """The gateway's hourly wake-up was removed on 2026-12-15, and its handling here on 2026-12-22."""
+        for sender in (GATEWAY, PERSON, DESK_APP):
+            self.assertEqual(relay.decide("repository_dispatch", {"action": "hourly", "sender": sender}).name,
+                             "ignore-event" if sender is GATEWAY else "ignore-bot" if sender is DESK_APP else "ignore-event")
 
-    def test_hourly_dispatch_from_others_is_ignored(self):
-        self.assertEqual(relay.decide("repository_dispatch", {"action": "hourly", "sender": PERSON}).name,
-                         "ignore-not-gateway")
-        self.assertEqual(relay.decide("repository_dispatch", {"action": "hourly", "sender": DESK_APP}).name,
-                         "ignore-bot")
-
-    def test_other_dispatch_types_are_ignored(self):
-        self.assertEqual(relay.decide("repository_dispatch", {"action": "desk", "sender": GATEWAY}).name,
-                         "ignore-dispatch-type")
+    def test_the_articles_a_day_are_a_command_with_one_figure(self):
+        self.assertEqual(relay.decide("issue_comment", comment_event("/pace 3\nStringer: @a")).payload,
+                         {"kind": "command", "number": 9, "comment_id": 100})
+        for text in ("/pace", "/pace 6", "/pace 12", "/pace 3 x", "/pace 3;"):
+            self.assertEqual(relay.decide("issue_comment", comment_event(text)).name, "ignore-not-command", text)
 
     def test_desk_app_is_ignored(self):
         for event_name, event in [("issues", issue_event(sender=DESK_APP)),

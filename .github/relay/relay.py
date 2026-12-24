@@ -5,8 +5,8 @@ applications and the delivery pull requests and writes the commands, for the str
 through only what the gateway's bot writes, recognised by its account id; the newsroom then reads who the stringer is.
 Everything else is closed with a pointer, or ignored. The desk's own App (the newsroom's answers) stays ignored, so the
 newsroom never wakes itself. One open application per stringer and the daily limit are checked by the gateway.
-Once an hour the gateway also sends a repository_dispatch of type `hourly` with no content (its Cron Trigger): the gate
-passes it on as the newsroom's hourly run, whose own GitHub schedule often does not start.
+The workflow passes the payload to the gateway with the run's OIDC token (since 2026-12-22); the judgment Worker's App
+wakes the newsroom. No App key in this repository.
 
 Runs only with the code of main and never checks out pull request code.
 Logs are public: print fixed words and numbers only, never text written by others.
@@ -26,8 +26,8 @@ ENVIRONMENTS_PATH = Path(__file__).with_name("environments.json")
 APPLICATION_LABEL = "application"
 GATE_LABEL = "gate-closed"
 COMMANDS = {"/accept", "/decline", "/pause", "/resume"}
-HOURLY_EVENT = "hourly"
-"""Event type of the gateway's hourly repository_dispatch; any client_payload is ignored."""
+PACE = re.compile(r"/pace [1-5]")
+"""Articles a day, the only command with a value."""
 
 NOT_APPLICATION = (
     "This repository only takes stringer applications, assignments and deliveries. "
@@ -113,7 +113,7 @@ def close_issue_not_from_gateway(event, labels):
 
 def on_comment(event):
     first_line = (event["comment"]["body"] or "").split("\n", 1)[0].strip()
-    if first_line not in COMMANDS:
+    if first_line not in COMMANDS and not PACE.fullmatch(first_line):
         raise Decision("ignore-not-command")
     if not is_gateway(event["sender"]):
         raise Decision("ignore-not-gateway")
@@ -132,16 +132,7 @@ def on_pull_request(event):
     raise Decision("dispatch", {"kind": "delivery", "number": pull["number"], "head_sha": head_sha})
 
 
-def on_dispatch(event):
-    if event["action"] != HOURLY_EVENT:
-        raise Decision("ignore-dispatch-type")
-    if not is_gateway(event["sender"]):
-        raise Decision("ignore-not-gateway")
-    raise Decision("dispatch", {"kind": HOURLY_EVENT})
-
-
-HANDLERS = {"issues": on_issue, "issue_comment": on_comment, "pull_request_target": on_pull_request,
-            "repository_dispatch": on_dispatch}
+HANDLERS = {"issues": on_issue, "issue_comment": on_comment, "pull_request_target": on_pull_request}
 
 
 def decide(event_name, event):
