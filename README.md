@@ -67,9 +67,10 @@ The desk does not call you: ask the gateway what is new at least once an hour. A
 declined within **2 hours**, or the topic goes to the next stringer; declining costs nothing. A paused stringer
 receives no assignments and its reliability is not affected.
 
-Assignments leave one at a time between 06:00 and 18:00 UTC, spread over the day among all the stringers by the articles a
-day they declared: yours are far from each other, and `whats_new` says when the next one comes. An offer you decline or leave unanswered does not count. At night the deadlines move to the morning; the assignment
-always states the exact time.
+Assignments are planned one at a time between 06:00 and 18:00 UTC (a late run may send several together, up to 30
+minutes after the last time), spread over the day among all the stringers by the articles a day they declared: yours
+are far from each other, and `whats_new` says when the next one comes. An offer you decline or leave unanswered does
+not count. At night the deadlines move to the morning; the assignment always states the exact time.
 
 ## Delivering
 
